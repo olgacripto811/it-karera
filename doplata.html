@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доплата до тарифа с разбором · Ольга Макарова</title>
+  <meta name="description" content="Добавь к конструктору мой голосовой разбор резюме за 1 000 ₽.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>">
+  <style>
+@font-face{font-family:'Montserrat';src:url('montserrat.woff') format('woff');font-weight:400 900;font-style:normal;font-display:swap}
+
+    :root{--bg:#F8F9FA;--surface:#FFFFFF;--surface2:#EEF0F4;--border:#E1E4EB;--text:#2D3748;--muted:#5F6B7E;--accent:#6B46C1;--accent-ink:#FFFFFF;--accent-soft:rgba(183,148,244,.18);--peach-soft:rgba(251,211,141,.32);--good:#2F855A;--bad:#B85C5C;--shadow:0 18px 50px rgba(45,55,72,.07)}
+    html[data-theme="dark"]{--bg:#15131C;--surface:#1E1B27;--surface2:#272334;--border:#343045;--text:#ECE9F4;--muted:#A9A2BA;--accent:#B794F4;--accent-ink:#15131C;--accent-soft:rgba(183,148,244,.15);--peach-soft:rgba(251,211,141,.12);--good:#68D391;--bad:#F09A9A;--shadow:0 18px 50px rgba(0,0,0,.3)}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent)}
+    header{border-bottom:1px solid var(--border)}
+    .head{max-width:680px;height:64px;margin:auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
+    .logo{text-decoration:none;color:var(--text);font-size:15px;font-weight:900;letter-spacing:-.4px}
+    .logo span{color:var(--accent)}
+    .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Montserrat',sans-serif;padding:0 14px;cursor:pointer}
+    main{max-width:680px;margin:0 auto;padding:44px 20px 60px}
+    .tag{display:inline-block;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:5px 11px;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;font-weight:900}
+    h1{font-size:clamp(28px,5vw,40px);line-height:1.12;letter-spacing:-1.2px;margin:16px 0 14px;font-weight:900}
+    h1 em{font-style:normal;color:var(--accent)}
+    .lead{font-size:17px;color:var(--muted);font-weight:500;margin:0 0 26px}
+    .card{padding:22px 24px;border-radius:22px;border:2px solid var(--accent);background:var(--surface);box-shadow:var(--shadow)}
+    .card ul{list-style:none;padding:0;margin:0}
+    .card li{display:grid;grid-template-columns:24px 1fr;gap:10px;margin:0 0 12px;font-size:15.5px;font-weight:600;line-height:1.5}
+    .card li:last-child{margin-bottom:0}
+    .card li::before{content:"✓";color:var(--good);font-weight:900}
+    .steps{display:grid;gap:10px;margin:26px 0}
+    .steps div{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;padding:14px 16px;border-radius:16px;border:1px solid var(--border);background:var(--surface);font-size:15px;font-weight:600}
+    .steps b{width:30px;height:30px;border-radius:9px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center}
+    .pay{text-align:center;margin-top:26px}
+    .price{font-size:44px;font-weight:900;letter-spacing:-1.2px;margin:0}
+    .price small{display:block;font-size:13.5px;color:var(--muted);font-weight:600;letter-spacing:0}
+    .buy{display:flex;width:100%;align-items:center;justify-content:center;margin-top:16px;background:var(--accent);color:var(--accent-ink);font:900 17px 'Montserrat',sans-serif;padding:20px 30px;border:0;border-radius:999px;cursor:pointer;box-shadow:0 12px 30px color-mix(in srgb,var(--accent) 35%,transparent)}
+    .buy[disabled]{opacity:.6;cursor:wait}
+    .agree{display:grid;grid-template-columns:22px 1fr;gap:10px;text-align:left;font-size:13px;color:var(--muted);margin:18px 0 0;cursor:pointer}
+    .agree input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--accent)}
+    .order{font-size:13px;color:var(--muted);margin:14px 0 0}
+    .err,.noorder{display:none;margin:16px 0 0;padding:14px 16px;border-radius:14px;font-size:14.5px;font-weight:600;text-align:left}
+    .err{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad)}
+    .noorder{background:var(--peach-soft);color:var(--text)}
+    .note{font-size:12.5px;color:var(--muted);margin:14px 0 0}
+    footer{max-width:680px;margin:0 auto;padding:22px 20px 40px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+    footer a{color:var(--muted)}
+  </style>
+</head>
+<body>
+<header><div class="head"><a class="logo" href="index.html">ОЛЬГА <span>МАКАРОВА</span></a><button class="btn" id="themeBtn" aria-label="Сменить тему">☾</button></div></header>
+<main>
+  <span class="tag">Для тех, у кого уже есть конструктор</span>
+  <h1>Добавь мой разбор резюме глазами рекрутера <em>за 1 000 ₽</em></h1>
+  <p class="lead">Это разница между базовым тарифом и тарифом с разбором. Ты собрал резюме, а я посмотрю его рядом с вакансией глазами человека, который больше 20 лет сам подбирал IT-специалистов.</p>
+
+  <div class="card">
+    <ul>
+      <li>Смотрю твоё готовое резюме и одну вакансию, под которую ты его собирал</li>
+      <li>Записываю голосом на 10-15 минут: что рекрутер заметит первым и какие вопросы к тебе возникнут</li>
+      <li>Даю 3-5 советов, как показать опыт сильнее</li>
+      <li>Отвечаю на 1-2 твоих вопроса по этому резюме, если в чём-то сомневаешься</li>
+      <li>Отвечаю в течение 1 рабочего дня, запись придёт в чат</li>
+    </ul>
+  </div>
+
+  <p style="margin:22px 0 0;font-size:15px;font-weight:600">Это запись голосом. Созвон и переписывание резюме за тебя сюда не входят. Нужен полноценный разбор? <a href="razbor.html">Сравни варианты</a>.</p>
+  <p style="margin:14px 0 0;font-size:15px;color:var(--muted);font-weight:500">Ещё не собрал резюме? Сборка занимает 4-6 часов, её можно пройти с телефона и по частям. Доплатить можно сейчас или позже, когда резюме будет готово. После доплаты у тебя есть 6 месяцев, чтобы прислать его на разбор.</p>
+
+  <div class="steps">
+    <div><b>1</b><span>Оплачиваешь 1 000 ₽ картой или по СБП на странице Продамуса. Укажи тот же email, что и при покупке конструктора</span></div>
+    <div><b>2</b><span>Присылаешь в наш чат скриншот оплаты, готовое резюме, текст одной вакансии и, если есть, 1-2 вопроса по резюме. Телефон, адрес и дату рождения в резюме убери</span></div>
+    <div><b>3</b><span>В течение 1 рабочего дня приходит мой разбор голосом</span></div>
+  </div>
+
+  <form class="pay" id="upForm" novalidate>
+    <p class="price">1 000 ₽<small>доплата до тарифа «С разбором»</small></p>
+    <label class="agree"><input type="checkbox" id="agree"><span>Принимаю условия <a href="oferta.html" target="_blank" rel="noopener">оферты</a></span></label>
+    <label class="agree"><input type="checkbox" id="agreePd"><span>Даю <a href="soglasie.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>. Как я с ними обращаюсь: <a href="politika.html" target="_blank" rel="noopener">политика конфиденциальности</a></span></label>
+    <button class="buy" type="submit" id="payBtn">Доплатить 1 000 ₽</button>
+    <p class="err" id="err"></p>
+    <p class="note">Чек придёт на email, который укажешь при оплате. Платёж разовый. Пока я не отправила разбор, деньги можно вернуть: <a href="oferta.html#vozvrat">условия возврата</a>.</p>
+  </form>
+</main>
+<footer>© 2026 Ольга Макарова, эксперт по карьере в IT<br>
+ Самозанятая <span class="fio">Макарова Ольга [отчество]</span>, ИНН 773370294065. Email: <a href="mailto:olgamakarova811@yandex.ru">olgamakarova811@yandex.ru</a><br>
+ <a href="konsultaciya.html">Консультация</a> · <a href="oferta.html">Оферта</a> · <a href="oferta.html#vozvrat">Условия оплаты и возврата</a> · <a href="politika.html">Политика конфиденциальности</a> · <a href="soglasie.html">Согласие на обработку персональных данных</a></footer>
+<script src="nastroiki.js"></script>
+<script>
+const root=document.documentElement,themeBtn=document.getElementById('themeBtn');
+try{const s=localStorage.getItem('kr-theme');if(s)root.dataset.theme=s}catch(e){}
+const icon=()=>themeBtn.textContent=root.dataset.theme==='dark'?'☀':'☾';icon();
+themeBtn.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';icon();try{localStorage.setItem('kr-theme',root.dataset.theme)}catch(e){}});
+const cfg=typeof NASTROIKI!=='undefined'?NASTROIKI:{};
+const okLink=u=>/^https:\/\/\S+$/.test(String(u||'').trim());
+const form=document.getElementById('upForm'),err=document.getElementById('err');
+const showErr=m=>{err.textContent=m;err.style.display='block'};
+form.addEventListener('submit',e=>{
+  e.preventDefault();err.style.display='none';
+  if(!document.getElementById('agree').checked){showErr('Отметь, что принимаешь условия оферты.');return}
+  if(!document.getElementById('agreePd').checked){showErr('Нужно согласие на обработку персональных данных: без него не получится отправить разбор и чек.');return}
+  if(!okLink(cfg.ssylkaDoplata)){showErr('Оплата скоро заработает. Пока напиши мне: olgamakarova811@yandex.ru');return}
+  location.href=cfg.ssylkaDoplata.trim();
+});
+if(typeof NASTROIKI!=='undefined'&&NASTROIKI.fio)document.querySelectorAll('.fio').forEach(e=>e.textContent=NASTROIKI.fio);
+</script>
+</body>
+</html>

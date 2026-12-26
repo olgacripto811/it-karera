@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Консультация по карьере в IT · Ольга Макарова</title>
+<meta name="description" content="Разберём, какую работу тебе искать, на какой уровень ты реально претендуешь и что мешает получать приглашения. Напиши мне в чат.">
+<style>
+@font-face{font-family:'Montserrat';src:url('montserrat.woff') format('woff');font-weight:400 900;font-style:normal;font-display:swap}
+
+    :root{--bg:#F8F9FA;--surface:#FFFFFF;--surface2:#EEF0F4;--border:#E1E4EB;--text:#2D3748;--muted:#5F6B7E;--accent:#6B46C1;--accent-ink:#FFFFFF;--accent-soft:rgba(183,148,244,.18);--peach-soft:rgba(251,211,141,.32);--good:#2F855A;--bad:#B85C5C;--shadow:0 18px 50px rgba(45,55,72,.07)}
+    html[data-theme="dark"]{--bg:#15131C;--surface:#1E1B27;--surface2:#272334;--border:#343045;--text:#ECE9F4;--muted:#A9A2BA;--accent:#B794F4;--accent-ink:#15131C;--accent-soft:rgba(183,148,244,.15);--peach-soft:rgba(251,211,141,.12);--good:#68D391;--bad:#F09A9A;--shadow:0 18px 50px rgba(0,0,0,.3)}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent)}
+    header{border-bottom:1px solid var(--border)}
+    .head{max-width:680px;height:64px;margin:auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
+    .logo{text-decoration:none;color:var(--text);font-size:15px;font-weight:900;letter-spacing:-.4px}
+    .logo span{color:var(--accent)}
+    .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Montserrat',sans-serif;padding:0 14px;cursor:pointer}
+    main{max-width:680px;margin:0 auto;padding:44px 20px 60px}
+    .tag{display:inline-block;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:5px 11px;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;font-weight:900}
+    h1{font-size:clamp(28px,5vw,40px);line-height:1.12;letter-spacing:-1.2px;margin:16px 0 14px;font-weight:900}
+    h1 em{font-style:normal;color:var(--accent)}
+    .lead{font-size:17px;color:var(--muted);font-weight:500;margin:0 0 26px}
+    .card{padding:22px 24px;border-radius:22px;border:2px solid var(--accent);background:var(--surface);box-shadow:var(--shadow)}
+    .card ul{list-style:none;padding:0;margin:0}
+    .card li{display:grid;grid-template-columns:24px 1fr;gap:10px;margin:0 0 12px;font-size:15.5px;font-weight:600;line-height:1.5}
+    .card li:last-child{margin-bottom:0}
+    .card li::before{content:"✓";color:var(--good);font-weight:900}
+    .steps{display:grid;gap:10px;margin:26px 0}
+    .steps div{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;padding:14px 16px;border-radius:16px;border:1px solid var(--border);background:var(--surface);font-size:15px;font-weight:600}
+    .steps b{width:30px;height:30px;border-radius:9px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center}
+    .pay{text-align:center;margin-top:26px}
+    .price{font-size:44px;font-weight:900;letter-spacing:-1.2px;margin:0}
+    .price small{display:block;font-size:13.5px;color:var(--muted);font-weight:600;letter-spacing:0}
+    .buy{display:flex;width:100%;align-items:center;justify-content:center;margin-top:16px;background:var(--accent);color:var(--accent-ink);font:900 17px 'Montserrat',sans-serif;padding:20px 30px;border:0;border-radius:999px;cursor:pointer;box-shadow:0 12px 30px color-mix(in srgb,var(--accent) 35%,transparent)}
+    .buy[disabled]{opacity:.6;cursor:wait}
+    .agree{display:grid;grid-template-columns:22px 1fr;gap:10px;text-align:left;font-size:13px;color:var(--muted);margin:18px 0 0;cursor:pointer}
+    .agree input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--accent)}
+    .order{font-size:13px;color:var(--muted);margin:14px 0 0}
+    .err,.noorder{display:none;margin:16px 0 0;padding:14px 16px;border-radius:14px;font-size:14.5px;font-weight:600;text-align:left}
+    .err{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad)}
+    .noorder{background:var(--peach-soft);color:var(--text)}
+    .note{font-size:12.5px;color:var(--muted);margin:14px 0 0}
+    footer{max-width:680px;margin:0 auto;padding:22px 20px 40px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+    footer a{color:var(--muted)}
+  
+h2{font-size:22px;line-height:1.25;font-weight:900;letter-spacing:-.5px;margin:38px 0 14px}
+.who{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;margin:26px 0 0;font-size:15px;line-height:1.5;font-weight:500}
+.who img{width:84px;height:84px;border-radius:18px;object-fit:cover;display:block}
+fieldset{border:0;padding:0;margin:0}
+.opts{display:grid;gap:9px}
+.opts label{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--border);border-radius:16px;background:var(--surface);font-size:15.5px;font-weight:600;line-height:1.4;cursor:pointer}
+.opts input{width:20px;height:20px;margin:0;accent-color:var(--accent)}
+.opts label:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.msg{margin:16px 0 0;padding:16px 18px;border-radius:18px 18px 18px 5px;background:var(--surface2);font-size:15px;font-weight:500;white-space:pre-line}
+.cap{margin:22px 0 0;font-size:13px;color:var(--muted);font-weight:700}
+.go{display:grid;gap:10px;margin-top:16px}
+.go a{display:flex;align-items:center;justify-content:center;min-height:58px;padding:14px 20px;border-radius:999px;border:2px solid var(--accent);color:var(--accent);background:var(--surface);font-size:16.5px;font-weight:900;text-decoration:none;text-align:center}
+.go a:first-child{background:var(--accent);color:var(--accent-ink)}
+.go a[hidden]{display:none}
+.go a:focus-visible,.opts input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.cost{font-size:30px;font-weight:900;letter-spacing:-.8px;margin:26px 0 0}.cost small{display:block;font-size:14.5px;letter-spacing:0;font-weight:500;color:var(--muted);line-height:1.5}
+</style>
+</head>
+<body>
+<header><div class="head"><a class="logo" href="index.html">ОЛЬГА <span>МАКАРОВА</span></a><button class="btn" id="themeBtn" aria-label="Сменить тему">☾</button></div></header>
+<main>
+<span class="tag">Консультация один на один</span>
+<h1>Разберём, почему тебя не зовут и <em>какую работу искать</em></h1>
+<p class="lead">Напиши мне в чат. Выбери, что ближе, и сообщение соберётся само, останется нажать «Отправить».</p>
+
+<fieldset>
+<legend class="cap" style="margin:0 0 10px">Что у тебя сейчас?</legend>
+<div class="opts" id="opts">
+<label><input type="radio" name="q" value="Откликаюсь, а меня не зовут." checked>Откликаюсь, а меня не зовут</label>
+<label><input type="radio" name="q" value="Собеседования есть, а офферов нет.">Собеседования есть, а офферов нет</label>
+<label><input type="radio" name="q" value="Не понимаю, на какую должность или уровень мне идти.">Не понимаю, на какую должность или уровень идти</label>
+<label><input type="radio" name="q" value="Хочу перейти в IT или сменить направление.">Хочу перейти в IT или сменить направление</label>
+<label><input type="radio" name="q" value="">Другое, напишу сам</label>
+</div>
+</fieldset>
+
+<p class="cap">Твоё сообщение, в чате его можно поправить</p>
+<div class="msg" id="msg" aria-live="polite"></div>
+<div class="go">
+<a id="tg" href="#" target="_blank" rel="noopener" hidden>Написать в Telegram</a>
+<a id="mx" href="#" target="_blank" rel="noopener" hidden>Написать в MAX</a>
+<a id="vk" href="#" target="_blank" rel="noopener" hidden>Написать во ВКонтакте</a>
+<a id="em" href="mailto:olgamakarova811@yandex.ru">Написать на почту</a>
+</div>
+<p class="note" id="copied" role="status"></p>
+
+<h2>Что будет дальше</h2>
+<div class="steps" style="margin-top:0">
+<div><b>1</b><span>Отвечу в течение 1 рабочего дня и задам пару вопросов</span></div>
+<div><b>2</b><span>Если консультация тебе не нужна, так и скажу. Переписка до записи бесплатная</span></div>
+<div><b>3</b><span>Предложу время по Москве. Запись действует, когда я её подтвержу</span></div>
+<div><b>4</b><span>Оплатишь и получишь ссылку на встречу</span></div>
+</div>
+
+<h2>Что разбираем</h2>
+<div class="card"><ul>
+<li><span>Какую работу тебе искать</span></li>
+<li><span>На какую должность и уровень ты реально претендуешь</span></li>
+<li><span>Что мешает получать приглашения и офферы</span></li>
+</ul></div>
+<p class="cost" id="cost" hidden><span id="price"></span><small id="dur">за консультацию</small></p>
+<p id="sale" hidden style="margin:10px 0 0;font-size:15.5px;font-weight:600"></p>
+
+<div class="who"><img src="author.jpg" alt="Ольга Макарова"><div><b>Ольга Макарова</b>, эксперт по карьере в IT. Больше 20 лет сама подбирала IT-специалистов и знаю, как тебя видят рекрутер и тимлид.</div></div>
+
+<p class="note" style="font-size:14px;margin-top:26px">Нужно только резюме? Его можно собрать самому: <a href="index.html">конструктор резюме под должность</a>.</p>
+<p class="note">Страница ничего о тебе не сохраняет: сообщение отправляешь ты сам, в своём мессенджере. Если присылаешь резюме, убери из него телефон, адрес и дату рождения. Можно и на почту: <a href="mailto:olgamakarova811@yandex.ru">olgamakarova811@yandex.ru</a>. <a href="politika.html">Политика конфиденциальности</a>.</p>
+</main>
+<footer>© 2026 Ольга Макарова, эксперт по карьере в IT<br>
+ Самозанятая <span class="fio">Макарова Ольга [отчество]</span>, ИНН 773370294065. Email: <a href="mailto:olgamakarova811@yandex.ru">olgamakarova811@yandex.ru</a><br>
+ <a href="konsultaciya.html">Консультация</a> · <a href="oferta.html">Оферта</a> · <a href="oferta.html#vozvrat">Условия оплаты и возврата</a> · <a href="politika.html">Политика конфиденциальности</a> · <a href="soglasie.html">Согласие на обработку персональных данных</a></footer>
+<script src="nastroiki.js"></script>
+<script>
+const root=document.documentElement;
+try{const s=localStorage.getItem('kr-theme');if(s)root.dataset.theme=s}catch(e){}
+document.getElementById('themeBtn').onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('kr-theme',root.dataset.theme)}catch(e){}};
+const cfg=typeof NASTROIKI!=='undefined'?NASTROIKI:{};
+const okLink=u=>/^https:\/\/\S+$/.test(String(u||'').trim());
+const $=i=>document.getElementById(i),v=k=>String(cfg[k]||'').trim().replace(/ (?=\d{3}|₽)/g,'\u00a0');
+const fromK=new URLSearchParams(location.search).get('from')==='konstruktor';
+const nick=v('telegramLichnyi').replace(/^https?:\/\/t\.me\//,'').replace(/^@/,'').replace(/\/$/,'');
+function text(){const q=document.querySelector('input[name=q]:checked').value;return 'Привет, Ольга! Хочу на консультацию.'+(fromK?'\nУ меня уже есть твой конструктор резюме.':'')+(q?'\n'+q:'')+'\nМоя должность и опыт: '}
+function draw(){const m=text();$('msg').textContent=m+'…';
+ if($('tg')&&/^[A-Za-z0-9_]{4,}$/.test(nick)){$('tg').hidden=false;$('tg').href='https://t.me/'+nick+'?text='+encodeURIComponent(m)}
+ if($('mx')&&okLink(v('maxSsylka'))){$('mx').hidden=false;$('mx').href=v('maxSsylka')}
+ if($('vk')&&okLink(v('vkSsylka'))){$('vk').hidden=false;$('vk').href=v('vkSsylka')}
+ $('em').href='mailto:olgamakarova811@yandex.ru?subject='+encodeURIComponent('Консультация')+'&body='+encodeURIComponent(m);
+}
+document.querySelector('.go').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+ if(a.id==='mx'||a.id==='vk'){try{navigator.clipboard.writeText(text()).then(()=>{$('copied').textContent='Сообщение скопировано: вставь его в чат.'},()=>{})}catch(e){}}}));
+$('opts').addEventListener('change',draw);draw();
+['tg','mx','vk'].forEach(i=>{if($(i).hidden)$(i).remove()});draw();
+if(v('cenaKonsultacii')){$('cost').hidden=false;$('price').textContent=v('cenaKonsultacii');if(v('dlitelnost'))$('dur').textContent='за консультацию, '+v('dlitelnost')}
+if(v('cenaPosleKonstruktora')){$('sale').hidden=false;$('sale').textContent='Купил конструктор резюме? Для тебя '+v('cenaPosleKonstruktora')+'. Напиши об этом в сообщении.'}
+if(typeof NASTROIKI!=='undefined'&&NASTROIKI.fio)document.querySelectorAll('.fio').forEach(e=>e.textContent=NASTROIKI.fio);
+</script>
+</body>
+</html>

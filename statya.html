@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Почему тебя не зовут даже с 3-5 годами опыта: 4 места, где теряется твоё резюме · Ольга Макарова</title>
+ <meta name="description" content="Взгляд изнутри найма от человека, который больше 20 лет сам подбирал айтишников: как тебя ищет фильтр, что за секунды видит рекрутер и почему большинство отказов вообще не про тебя.">
+ <meta property="og:type" content="article">
+ <meta property="og:title" content="Почему тебя не зовут даже с 3-5 годами опыта: 4 места, где теряется твоё резюме">
+ <meta property="og:description" content="Взгляд изнутри найма от человека, который больше 20 лет сам подбирал айтишников: как тебя ищет фильтр, что за секунды видит рекрутер и почему большинство отказов вообще не про тебя.">
+ <meta property="og:image" content="author.jpg">
+ <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+ <style>
+@font-face{font-family:'Montserrat';src:url('montserrat.woff') format('woff');font-weight:400 900;font-style:normal;font-display:swap}
+
+ /* Палитра: светлая тема (цвета из брендбука Ольги: воздушный белый, грифельный, лаванда, мята, персик) */
+ :root{
+ --bg:#F8F9FA;
+ --surface:#FFFFFF;
+ --surface2:#E8EBF0;
+ --border:#E1E4EB;
+ --text:#2D3748;
+ --muted:#5F6B7E;
+ --accent:#6B46C1;
+ --accent-ink:#FFFFFF;
+ --accent-soft:rgba(183,148,244,.18);
+ --peach-soft:rgba(251,211,141,.32);
+ --good:#2F855A;
+ --bad:#B85C5C;
+ --shadow:0 18px 50px rgba(45,55,72,.07);
+ }
+ /* Палитра: тёмная тема (графит с лавандой) */
+ html[data-theme="dark"]{
+ --bg:#15131C;--surface:#1E1B27;--surface2:#272334;--border:#343045;
+ --text:#ECE9F4;--muted:#A9A2BA;--accent:#B794F4;--accent-ink:#15131C;
+ --accent-soft:rgba(183,148,244,.15);--peach-soft:rgba(251,211,141,.12);--good:#68D391;--bad:#F09A9A;
+ --shadow:0 18px 50px rgba(0,0,0,.3);
+ }
+
+ *{box-sizing:border-box}
+ html{scroll-behavior:smooth;scroll-padding-top:84px}
+ body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+ strong{font-weight:800}
+ em{font-style:italic;font-weight:500}
+ img{max-width:100%;display:block}
+ .progress{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#B794F4,#FBD38D);z-index:100}
+
+ header.site{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px)}
+ .head{max-width:960px;min-height:64px;margin:auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+ .logo{text-decoration:none;color:var(--text);line-height:1.25}
+ .logo b{display:block;font-size:15px;font-weight:900;letter-spacing:-.4px;white-space:nowrap}
+ .logo b span{color:var(--accent)}
+ .logo small{display:block;font-size:11.5px;color:var(--muted);font-weight:600}
+ .actions{display:flex;gap:8px;flex-shrink:0}
+ .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Montserrat',sans-serif;padding:0 14px;cursor:pointer}
+ .btn:hover{border-color:var(--accent)}
+
+ main{max-width:960px;margin:0 auto;padding:0 24px 80px}
+ article{max-width:780px;margin:0 auto}
+
+ .hero{padding:60px 0 36px;border-bottom:1px solid var(--border);max-width:860px}
+ .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:6px 12px;font-size:11px;letter-spacing:1.1px;text-transform:uppercase;font-weight:800}
+ h1{font-size:clamp(32px,5.6vw,56px);letter-spacing:-2px;line-height:1.08;margin:18px 0 18px;font-weight:900}
+ .lead{font-size:clamp(17px,2.2vw,20px);line-height:1.55;color:var(--muted);font-style:italic;font-weight:500;margin:0}
+ .author-chip{display:flex;align-items:center;gap:12px;margin-top:26px}
+ .author-chip .ava{width:48px;height:48px;border-radius:50%;overflow:hidden;border:2px solid #B794F4}
+ .author-chip .ava img{width:100%;height:100%;object-fit:cover}
+ .author-chip b{display:block;font-size:14px}.author-chip span{font-size:12.5px;color:var(--muted)}
+
+ .intro{margin:34px 0 0}
+ .intro p{font-size:18px;line-height:1.65}
+ .promise{display:grid;grid-template-columns:1.3fr .9fr;gap:14px;margin:26px 0 0}
+ .card{padding:22px 24px;border:1px solid var(--border);border-radius:20px;background:var(--surface);box-shadow:var(--shadow)}
+ .card.accent{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+ .card.peach{background:var(--peach-soft)}
+ .card .label{font-size:10.5px;text-transform:uppercase;letter-spacing:1.1px;font-weight:900;opacity:.75;margin-bottom:10px}
+ .card ul{margin:0;padding-left:18px}.card li{margin:6px 0;font-weight:600;font-size:15px}
+ .card p{margin:0;font-weight:600;font-size:15px;line-height:1.55}
+
+ .toc{margin:34px 0 52px;padding:20px 22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+ .toc h2{margin:0 0 12px;font-size:17px;letter-spacing:-.3px}
+ .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+ .toc a{font-size:13.5px;color:var(--muted);text-decoration:none;font-weight:600}.toc a:hover{color:var(--accent)}
+
+ section{margin:0 0 64px}
+ .kicker{color:var(--accent);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.3px;margin-bottom:8px}
+ h2{font-size:clamp(26px,4vw,36px);line-height:1.15;letter-spacing:-1.2px;margin:0 0 22px;font-weight:900}
+ h3{font-size:21px;line-height:1.3;letter-spacing:-.4px;margin:32px 0 12px;font-weight:800}
+ p{margin:0 0 16px}
+ .big{font-size:20px;line-height:1.58;font-weight:600}
+ ul,ol{padding-left:22px;margin:12px 0 20px}li{margin:7px 0;padding-left:3px}
+
+ .callout{margin:24px 0;padding:20px 22px;border-radius:16px;background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent)}
+ .callout .cap{font-size:10.5px;font-weight:900;color:var(--accent);letter-spacing:1.1px;text-transform:uppercase;margin-bottom:6px}
+ .callout p:last-child{margin-bottom:0}
+ .callout.peach{background:var(--peach-soft);border-left-color:#E0A84A}
+ .callout.method{border-left-color:var(--good)}.callout.method .cap{color:var(--good)}
+ .callout h3{margin-top:0}
+
+ blockquote{margin:28px 0;padding:24px 26px;border-radius:20px;background:var(--accent);color:var(--accent-ink);font-size:clamp(18px,2.5vw,22px);line-height:1.45;font-weight:700;letter-spacing:-.2px}
+ blockquote p{margin:0}
+ blockquote strong{font-weight:900}
+
+ .chain{display:grid;gap:0;margin:24px 0}
+ .link{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:18px 20px;border:1px solid var(--border);border-radius:16px;background:var(--surface)}
+ .link .n{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font-weight:900}
+ .link b.t{display:block;margin:4px 0 6px;font-size:17px}
+ .link p{font-size:15px;margin:0 0 10px}.link p:last-child{margin-bottom:0}
+ .down{justify-self:center;width:2px;height:22px;background:var(--accent);opacity:.45}
+ .link.final{border-color:var(--accent);background:var(--accent-soft)}
+
+ .steps{display:grid;gap:14px;margin:24px 0}
+ .step{border:1px solid var(--border);border-radius:18px;background:var(--surface);overflow:hidden;box-shadow:var(--shadow)}
+ .step-body{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 20px}
+ .step .n{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:900}
+ .step h3{margin:4px 0 8px;font-size:18px}
+ .step p,.step li{font-size:15px}.step p:last-child,.step ul:last-child,.step ol:last-child{margin-bottom:0}
+
+ figure.shot{margin:22px 0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--surface)}
+ figure.shot img{width:100%;height:auto;cursor:zoom-in}
+ figure.shot figcaption{padding:10px 14px;font-size:13px;color:var(--muted);border-top:1px solid var(--border)}
+ .step figure.shot{margin:0;border:0;border-top:1px solid var(--border);border-radius:0}
+
+ .ph{display:grid;place-items:center;align-content:center;text-align:center;gap:6px;padding:28px 18px;min-height:160px;background:repeating-linear-gradient(135deg,var(--surface2) 0 12px,var(--surface) 12px 24px);color:var(--muted);font-size:13.5px;font-weight:600}
+ .ph b{color:var(--text);font-size:14px}
+
+ .story{margin:22px 0;padding:22px 24px;border-radius:18px;border:1px solid var(--border);background:var(--surface)}
+ .story dl{margin:0;display:grid;gap:10px}
+ .story dt{font-size:10.5px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}
+ .story dd{margin:0;font-size:15px}
+ .story dd p{margin:0 0 10px}.story dd p:last-child{margin:0}
+
+ .author{display:grid;grid-template-columns:140px 1fr;gap:22px;align-items:start;padding:22px;border-radius:20px;border:1px solid var(--border);background:var(--surface);margin:20px 0 0}
+ .author .photo{width:140px;height:140px;border-radius:18px;overflow:hidden;border:3px solid #B794F4}
+ .author .photo img{width:100%;height:100%;object-fit:cover}
+ .author ul{margin:8px 0 14px}
+ .author p:last-child{margin-bottom:0}
+
+ .cta{margin:24px 0 0;padding:30px 28px;border-radius:24px;background:var(--accent);color:var(--accent-ink)}
+ .cta h2{color:var(--accent-ink);margin-bottom:14px}
+ .cta p{font-size:16px}
+ .cta ul{margin:10px 0 22px}
+ .cta .price{margin:0 0 20px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.14);font-weight:700}
+ html[data-theme="dark"] .cta .price{background:rgba(21,19,28,.16)}
+ .cta .button{display:inline-block;background:var(--accent-ink);color:var(--accent);font-weight:900;font-size:15px;text-decoration:none;padding:15px 26px;border-radius:999px}
+ .backup{margin:22px 0 0;padding:20px 22px;border-radius:18px;border:1px dashed var(--border);background:var(--surface)}
+ .backup p{margin:0 0 12px}.backup a{font-weight:800}
+
+ /* Запасной канал связи: форма email */
+ .subscribe{margin:16px 0 0;padding:22px;border-radius:18px;border:1px solid var(--border);background:var(--surface)}
+ .subscribe h3{margin:0 0 6px;font-size:18px}
+ .subscribe p{margin:0 0 14px;font-size:15px;color:var(--muted)}
+ .subscribe .row{display:flex;gap:10px;flex-wrap:wrap}
+ .subscribe input[type=email]{flex:1 1 240px;height:48px;border:1px solid var(--border);border-radius:999px;background:var(--bg);color:var(--text);font:600 15px 'Montserrat',sans-serif;padding:0 18px}
+ .subscribe input[type=email]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+ .subscribe button{height:48px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:900 14px 'Montserrat',sans-serif;padding:0 22px;cursor:pointer}
+ .subscribe button:hover{filter:brightness(1.08)}
+ .subscribe .consent{display:flex;gap:10px;align-items:flex-start;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+ .subscribe .consent input{margin-top:3px;flex-shrink:0;accent-color:var(--accent)}
+ .subscribe .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+ .subscribe .done{margin:4px 0 0;color:var(--text)}
+ [hidden]{display:none!important}
+
+ footer{max-width:780px;margin:0 auto;padding-top:28px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+
+ .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;place-items:center;z-index:200;padding:20px;cursor:zoom-out}
+ .lightbox.open{display:grid}.lightbox img{max-height:92vh;border-radius:10px}
+
+ @media(max-width:720px){
+ .head,main{padding-left:16px;padding-right:16px}
+ .logo small{display:none}
+ .hero{padding-top:40px}h1{letter-spacing:-1.2px}
+ .promise,.toc-grid{grid-template-columns:1fr}
+ .author{grid-template-columns:1fr}.author .photo{width:110px;height:110px}
+ .top-text{display:none}section{margin-bottom:52px}.big{font-size:18px}
+ .cta{padding:24px 20px}
+ .link,.step-body{grid-template-columns:36px 1fr;gap:12px;padding:16px}
+ .subscribe button{width:100%}
+ }
+ </style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+ <div class="head">
+ <a class="logo" href="#top"><b>ОЛЬГА <span>МАКАРОВА</span></b><small>Больше 20 лет по ту сторону найма. Теперь на стороне айтишника</small></a>
+ <div class="actions">
+ <button class="btn top-text" onclick="document.querySelector('.toc').scrollIntoView()">Содержание</button>
+ <button class="btn" id="themeBtn" aria-label="Сменить тему">☾</button>
+ </div>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero">
+ <span class="eyebrow">Бесплатный разбор · карьера в IT</span>
+ <h1>Почему тебя не зовут даже с 3-5 годами опыта: 4 места, где теряется твоё резюме</h1>
+ <p class="lead">Взгляд изнутри найма от человека, который больше 20 лет сам подбирал айтишников: как тебя ищет фильтр, что за секунды видит рекрутер и почему большинство отказов вообще не про тебя. В конце проверка, которую можно сделать прямо сейчас.</p>
+ <div class="author-chip"><div class="ava"><img src="author.jpg" alt="Ольга Макарова"></div><div><b>Ольга Макарова</b><span>эксперт по карьере в IT</span></div></div>
+ </section>
+
+ <article>
+ <div class="intro">
+ <p>Если у тебя 3-5 лет опыта в IT, ты месяцами откликаешься, а в ответ приходят автоотказы, «просмотрено» или просто тишина, этот материал объяснит, что на самом деле происходит с твоим резюме.</p>
+ <p><strong>Рынок стал жёстче, это правда. Но дело не только в нём и точно не в том, что ты плохой специалист.</strong> И даже не в нейронке, которая якобы режет всех подряд.</p>
+ <p>Твоё резюме теряется в одном из четырёх мест по дороге к человеку, который принимает решение. Я покажу каждое изнутри, потому что больше 20 лет сама стояла на этой дороге.</p>
+ </div>
+
+ <div class="promise">
+ <div class="card accent"><div class="label">📌 Что ты узнаешь из этой статьи</div>
+ <ul>
+ <li>что на самом деле значат автоотказ и «тишина» на hh;</li>
+ <li>по какому пути идёт твоё резюме от отклика до приглашения и где оно отваливается;</li>
+ <li>почему опыта стало больше, а звать стали реже;</li>
+ <li>с чего начать, чтобы резюме перестало теряться.</li>
+ </ul>
+ </div>
+ <div class="card peach"><div class="label">В конце</div><p>А в конце я дам две проверки: <strong>«Логи откликов»</strong> и <strong>«Вакансия и резюме рядом»</strong>. Первая быстро покажет, где рвётся твой поиск. Вторая покажет, что именно в резюме не так.</p></div>
+ </div>
+
+ <nav class="toc">
+ <h2>Содержание</h2>
+ <div class="toc-grid">
+ <a href="#me">1. Кто я</a>
+ <a href="#silence">2. Что значит тишина на hh</a>
+ <a href="#why">3. Почему кажется, что режет нейронка</a>
+ <a href="#places">4. 4 места, где теряется резюме</a>
+ <a href="#start">5. С чего начать: три шага</a>
+ <a href="#story">6. Как это выглядит на практике</a>
+ <a href="#check">7. Две проверки</a>
+ <a href="#next">8. Что дальше</a>
+ </div>
+ </nav>
+
+ <section id="me">
+ <div class="kicker">👩‍💼 Кто я</div>
+ <div class="author">
+ <div class="photo"><img src="author.jpg" alt="Ольга Макарова, эксперт по карьере в IT"></div>
+ <div>
+ <p><strong>Меня зовут Ольга, я эксперт по карьере для IT-специалистов.</strong></p>
+ <ul>
+ <li>больше 20 лет сама подбирала IT-специалистов: одна, без помощников, в среднем 4-7 наймов в месяц, а под крупные проекты до 50 человек за 2 месяца; через мои руки прошло больше 5000 кандидатов;</li>
+ <li>в 2021-2023 годах вела своё IT-рекрутинговое агентство;</li>
+ <li>больше 150 IT-специалистов прошли у меня карьерный коучинг;</li>
+ <li>я дочь программиста и с детства говорю с айтишниками на одном языке.</li>
+ </ul>
+ <p>Я знаю, как рекрутер ищет резюме по базе, как просматривает найденное и как потом его читает тимлид. Теперь я на другой стороне: помогаю айтишникам сделать так, чтобы их находили и звали.</p>
+ <p>Для тех, кто хочет собрать резюме сам, я сделала конструктор резюме под должность. Расскажу о нём в конце.</p>
+ </div>
+ </div>
+ </section>
+
+ <section id="silence">
+ <div class="kicker">Рамка проблемы</div>
+ <h2>⚠️ Тишина на hh не значит «ты плохой специалист»</h2>
+ <p class="big">Чаще всего ко мне приходят мидлы с опытом 3-5 лет, которые ищут работу больше трёх месяцев. Картина у всех похожая:</p>
+ <ul>
+ <li>30, 50, 100 откликов;</li>
+ <li>автоотказы через пару часов;</li>
+ <li>«просмотрено» и больше ничего;</li>
+ <li>одно приглашение на десятки откликов, и даже там отказ после всех этапов.</li>
+ </ul>
+ <p>Причин никто не объясняет. Система не работает, а логов нет.</p>
+ <p>И с каждым месяцем всё громче мысль, что дело в тебе: «может, я переоценён», «может, без знакомств правда никуда». Подушка тает, а соглашаться на меньшие деньги страшно и обидно.</p>
+ <blockquote><p><strong>Тишина опасна не тем, что тебя отвергли. А тем, что ты начинаешь чинить не то: рассылаешь больше откликов и переписываешь резюме вслепую.</strong></p></blockquote>
+ <p>Я разбираю такие ситуации постоянно. Сейчас покажу, что на самом деле происходит с твоим откликом.</p>
+ </section>
+
+ <section id="why">
+ <div class="kicker">Привычный путь</div>
+ <h2>🤔 Почему кажется, что всех режет нейронка</h2>
+ <p class="big">Логика понятная. Автоотказ на hh приходит через пару часов, а то и быстрее. Человек столько резюме не читает. Значит, режет машина: ATS, фильтр, нейронка.</p>
+ <p>Отсюда то, что делают почти все:</p>
+ <ul>
+ <li>прогоняют резюме через ChatGPT, «чтобы прошло фильтр»;</li>
+ <li>добавляют ключевые слова из вакансий;</li>
+ <li>отправляют ещё больше откликов.</li>
+ </ul>
+ <p>А в самом резюме остаётся то, что раньше всегда работало: обязанности, стек и опыт, который «говорит сам за себя».</p>
+
+ <h3>Что из этого выходит</h3>
+ <p>Текст становится гладким и грамотным. Откликов всё больше. А ответов не прибавляется: всё те же автоотказы, «просмотрено» и тишина.</p>
+ <p>И появляется самое обидное чувство: <strong>«я стал опытнее, а звать перестали»</strong>.</p>
+
+ <div class="callout">
+ <div class="cap">Это не твоя вина</div>
+ <p><strong>Ты не стал хуже. Ты играешь по старым правилам.</strong></p>
+ <p>На пике рынка рекрутеры сами писали первыми и додумывали за кандидата, что он умеет. Резюме с обязанностями и стеком хватало. Искать работу по-другому никто не учился, потому что не было нужды: работа находила сама.</p>
+ <p>А теперь на твои вакансии откликаются и люди с 7-10 годами опыта, которые готовы пойти на позицию мидла. Поэтому твои 3-5 лет должны быть видны сразу. Если их нужно додумывать, ты проигрываешь тому, у кого опыт виден с первого взгляда.</p>
+ </div>
+ </section>
+
+ <section id="places">
+ <div class="kicker">Как на самом деле</div>
+ <h2>🔍 Где на самом деле теряется твоё резюме</h2>
+ <p class="big"><strong>Фильтр не злой. Он честно ищет совпадение с должностью. А резюме по старым правилам ни с чем не совпадает.</strong></p>
+ <p>На хорошую вакансию приходят сотни откликов. И робот, и рекрутер, и тимлид ищут одно: совпадение с конкретной должностью и опыт, который видно сразу. Никто по дороге не додумывает за кандидата.</p>
+ <p>Вот четыре места, где резюме теряется 👇</p>
+
+ <div class="chain">
+ <div class="link"><div class="n">1</div><div>
+ <b class="t">Поиск и фильтр.</b>
+ <p>Рекрутер задаёт роботу должность, ключевые слова и стек и ищет по базе резюме. Если этих слов в резюме нет, робот его не находит, и для рекрутера тебя просто не существует.</p>
+ <p>Если ты откликаешься сам, решают название резюме и сопроводительное письмо. А ещё рекрутер может включить на hh авторазбор: задать критерии (желаемый доход, город, опыт, образование, языки, ответы на вопросы) и заранее выбрать отказ для тех, кто не подошёл. Тогда отказ приходит в течение часа, и твоё резюме никто не открывает. Это не оценка тебя, это настройка, которую рекрутер сделал один раз для всех. Если в резюме осталась зарплата с пика рынка, оно может выпасть по вилке, и его никто даже не увидит.</p>
+ <p>Но чаще бывает по-другому: рекрутер такое резюме просто не открывает. Когда он закрывает вакансию или переводит отклики в архив, hh предлагает отправить отказ всем, кто не прошёл. Рекрутер соглашается, и отказ уходит всем разом, в том числе тем, чьё резюме он так и не открыл. <strong>То есть твоё резюме никто не читал.</strong></p>
+ </div></div>
+ <div class="down"></div>
+ <div class="link"><div class="n">2</div><div>
+ <b class="t">Рекрутер открыл резюме.</b>
+ <p>Он не читает его целиком. Он ищет подтверждение нужного опыта за последние 5 лет. Если там нужного нет или он прямо не назван, рекрутер идёт искать в дополнительной информации и ключевых навыках. Дочитает он или нет, уже вопрос удачи.</p>
+ <p>Если зарплата не попадает в вилку, такое резюме чаще всего уходит в резерв. Для тебя это та же тишина.</p>
+ </div></div>
+ <div class="down"></div>
+ <div class="link"><div class="n">3</div><div>
+ <b class="t">Стопка из 100-500 резюме.</b>
+ <p>Столько рекрутер может просмотреть за день. Шаблон сам по себе не плох: глаз привыкает и сразу опускается в нужные строчки. Но чаще после сотни похожих резюме глаз замыливается, и твоё сливается с остальными.</p>
+ <p>А ещё рекрутер, который поверил в кандидата, может защищать его перед тимлидом. Для этого ему нужны зацепки в резюме. Нет зацепок, значит, нечем защищать.</p>
+ </div></div>
+ <div class="down"></div>
+ <div class="link"><div class="n">4</div><div>
+ <b class="t">Тимлид.</b>
+ <p>Его задача понять, есть ли у кандидата нужный опыт для должности, проекта или компании. Времени у него ещё меньше, чем у рекрутера. Оценить по косвенным признакам он может, но это редкость. Обычно он отдаёт отбор рекрутеру, сам проводит 1-3 финальных интервью, перепроверяет подборку и говорит рекрутеру, кого искать дальше. Резюме, где опыт нужно додумывать, здесь не проходит.</p>
+ </div></div>
+ <div class="down"></div>
+ <div class="link final"><div class="n">✓</div><div>
+ <p><strong>Итог:</strong> «просмотрено», тишина, автоотказ. И мысль «меня режет нейронка» или «со мной что-то не так».</p>
+ </div></div>
+ </div>
+
+ <blockquote><p>💡 <strong>Большинство отказов вообще не про тебя. Тебя не отвергли, тебя не нашли и не увидели.</strong> Настоящий отказ, когда рекрутер прочитал резюме и решил «не подходит», бывает гораздо реже: мало кто из рекрутеров тратит время на обратную связь.</p></blockquote>
+
+ <p>Получается, чинить надо не количество откликов и не гладкость текста. <strong>Чинить надо то, совпадает ли резюме с целью.</strong></p>
+
+ <div class="callout method">
+ <div class="cap">Мой принцип</div>
+ <h3>Мой принцип: резюме под цель</h3>
+ <p>Я начинаю не с вопроса «как сделать резюме красивее», а с вопроса: <strong>под какую цель это резюме?</strong></p>
+ <p>В идеале цель это конкретная вакансия. Но честно: под каждую вакансию резюме мало кто будет переделывать. Поэтому реальный минимум такой: <strong>резюме под должность и направление компании.</strong> Например, банк, продуктовая компания или консалтинг.</p>
+ <p>Тогда на каждом из четырёх мест есть совпадение: робот находит, рекрутер сразу видит нужный опыт, в стопке есть зацепки, а тимлиду не нужно ничего додумывать.</p>
+ </div>
+ </section>
+
+ <section id="start">
+ <div class="kicker">Что делать</div>
+ <h2>🧩 С чего начать: три шага</h2>
+ <div class="steps">
+ <div class="step"><div class="step-body"><div class="n">1</div><div>
+ <h3>Найти, где рвётся.</h3>
+ <p>Не переписывать всё в пятый раз, а сначала понять, на каком из четырёх мест теряется именно твоё резюме. Это покажут проверки в конце статьи.</p>
+ </div></div></div>
+ <div class="step"><div class="step-body"><div class="n">2</div><div>
+ <h3>Собрать резюме под должность.</h3>
+ <ul>
+ <li>название резюме совпадает с должностью, как её пишут в вакансиях, а не просто «Программист»;</li>
+ <li>слова и стек из вакансий этой должности есть в резюме, но только то, что ты реально делал: скрытый опыт почти всегда находится, врать не нужно;</li>
+ <li>нужный опыт видно в опыте за последние 5 лет, а не где-то внизу.</li>
+ </ul>
+ </div></div></div>
+ <div class="step"><div class="step-body"><div class="n">3</div><div>
+ <h3>Заменить обязанности на зацепки.</h3>
+ <p>Должностная инструкция говорит, что ты был обязан делать. Зацепка говорит, что ты сделал и что из этого вышло. Сюда же опыт, который ты считаешь неважным: другие задачи на работе, проекты вне основной роли. Именно его чаще всего не хватает рекрутеру, чтобы отстоять тебя.</p>
+ </div></div></div>
+ </div>
+
+ <h3>А что с нейросетью?</h3>
+ <p>Нейросеть не враг. С ней можно быстро делать персональные отклики и сопроводительные под вакансию. Но работает она, только когда ты знаешь, что ей дать и что потом проверить. Иначе получится ещё одно гладкое резюме в стопке из сотни таких же.</p>
+
+ <div class="callout peach">
+ <p>📎 <strong>Самому это долго.</strong> Понять, какие блоки поставить первыми под твою должность, в каком порядке и как переписать обязанности в зацепки, можно. Но придётся перебрать много вариантов: под разные должности порядок блоков разный. Я знаю больше 15 вариантов резюме под разные задачи и собрала их в конструктор резюме под должность.</p>
+ </div>
+ </section>
+
+ <section id="story">
+ <div class="kicker">Из практики</div>
+ <h2>📂 Как это выглядит на практике</h2>
+ <div class="story">
+ <dl>
+ <dt>С чем пришёл</dt>
+ <dd><p>Программист, 3 года опыта, разрабатывал ПО в банке. Искал работу больше 4 месяцев, отправил 30 откликов в банки и не получил ни одного ответа.</p>
+ <p>Его резюме терялось на втором и третьем местах. В опыте была только его узкая задача, поэтому рекрутер не видел подтверждения нужного опыта. А другие задачи, которые он делал, в резюме не попали, и зацепиться было не за что.</p></dd>
+ <dt>Что сделали</dt>
+ <dd>Уточнили резюме и нашли другие задачи, которые он выполнял. Расширили круг вакансий, на которые он подходит. Отправили 8 персональных откликов.</dd>
+ <dt>Что изменилось</dt>
+ <dd>6 приглашений и 2 оффера за 3 недели. Зарплата на 20% больше, чем он ожидал, плюс соцпакет и гибкий удалённый график.</dd>
+ </dl>
+ </div>
+ <figure class="shot"><div class="ph"><b>🖼 Место для картинки</b>Контраст: 30 откликов и 0 ответов против 8 откликов и 6 приглашений</div><figcaption>Опыт тот же, разное резюме</figcaption></figure>
+ <blockquote><p>💡 <strong>30 откликов и 0 ответов против 8 откликов и 6 приглашений. Опыт тот же. Поменялось только то, как его видно.</strong></p></blockquote>
+ </section>
+
+ <section id="check">
+ <div class="kicker">Сделай сейчас</div>
+ <h2>📝 Две проверки: сделай прямо сейчас</h2>
+
+ <h3>Проверка 1. «Логи откликов»</h3>
+ <p>Это самая быстрая проверка.</p>
+ <div class="steps">
+ <div class="step"><div class="step-body"><div class="n">1</div><div>
+ <p><strong>Шаг 1.</strong> Открой свои отклики на hh.</p>
+ </div></div>
+ <figure class="shot"><img src="hh-stats.png" alt="Статистика резюме на hh за неделю: показы 0, просмотры 0, приглашения 0" loading="lazy"><figcaption>Так выглядит статистика резюме на hh: показы, просмотры, приглашения</figcaption></figure>
+ </div>
+ <div class="step"><div class="step-body"><div class="n">2</div><div>
+ <p><strong>Шаг 2.</strong> Разложи их на четыре кучки:</p>
+ <ul>
+ <li>❓ не просмотрено;</li>
+ <li>❓ автоотказ;</li>
+ <li>❓ просмотрено и тишина;</li>
+ <li>❓ приглашения.</li>
+ </ul>
+ </div></div></div>
+ <div class="step"><div class="step-body"><div class="n">3</div><div>
+ <p><strong>Шаг 3.</strong> Посмотри, где больше всего:</p>
+ <ul>
+ <li>много «не просмотрено» и автоотказов: резюме теряется на первом месте, его не находят или не открывают;</li>
+ <li>много «просмотрено и тишина»: на втором и третьем, открыли, но не увидели нужного опыта или зацепок;</li>
+ <li>приглашения есть, а дальше отказы: резюме уже работает, затык дальше по пути.</li>
+ </ul>
+ </div></div></div>
+ </div>
+
+ <h3>Проверка 2. «Вакансия и резюме рядом»</h3>
+ <p>Это самая показательная проверка.</p>
+ <div class="steps">
+ <div class="step"><div class="step-body"><div class="n">1</div><div>
+ <p><strong>Шаг 1.</strong> Открой вакансию, на которую откликался и получил отказ или тишину.</p>
+ </div></div></div>
+ <div class="step"><div class="step-body"><div class="n">2</div><div>
+ <p><strong>Шаг 2.</strong> Рядом открой своё резюме и честно ответь себе:</p>
+ <ol>
+ <li>❓ <strong>Название резюме совпадает с должностью в вакансии?</strong></li>
+ <li>❓ <strong>Слова и стек из вакансии есть в резюме?</strong></li>
+ <li>❓ <strong>Нужный опыт находится за 10 секунд в опыте за последние 5 лет?</strong></li>
+ <li>❓ <strong>Есть хоть одна зацепка, кроме обязанностей: задача и что из неё вышло?</strong></li>
+ </ol>
+ </div></div></div>
+ </div>
+ <p>Каждое «нет» показывает место, где твоё резюме теряется. Если ты сам не нашёл подтверждение за 10 секунд, рекрутер тоже не найдёт.</p>
+
+ <div class="callout">
+ <p><strong>Проверки показывают, где теряется резюме.</strong> Но не показывают, как его пересобрать: какие блоки поставить первыми под твою должность и что написать вместо обязанностей. Для этого нужно готовое.</p>
+ </div>
+ </section>
+
+ <section id="next">
+ <div class="cta">
+ <h2>🤝 Если хочешь собрать резюме под свою должность</h2>
+ <p>Для этого я сделала <strong>конструктор резюме под должность</strong>.</p>
+ <p><strong>Как это устроено.</strong> Резюме собирается из блоков, и под каждую должность впереди стоят разные блоки. В конструкторе 17 блоков и больше 15 схем резюме под разные IT-должности. Ты получаешь PDF-руководство и ИИ-ассистента «Сборщик резюме», которого запускаешь в своей нейросети. Он ведёт тебя по шагам: ты выбираешь цель, а он подсказывает, какие блоки поставить первыми, задаёт вопросы, помогает найти скрытый опыт и превратить обязанности в зацепки.</p>
+ <p><strong>Что у тебя будет на выходе:</strong></p>
+ <ul>
+ <li>резюме под одну должность и направление компании, которое находит поиск и сразу понимает рекрутер;</li>
+ <li>понимание, как самому пересобрать его под другую должность.</li>
+ </ul>
+ <p>Это не «перепишу за тебя». Ты собираешь своё резюме из своего опыта и дальше умеешь делать это сам.</p>
+ <p><strong>Сколько это займёт.</strong> Первое резюме собирается за 4-6 часов. Компьютер не нужен: можно отвечать на вопросы с телефона, голосом или текстом, и разбить всё на 3-4 захода.</p>
+ <p class="price">1 990 ₽: резюме под вакансию с ИИ-ассистентом. 2 990 ₽: то же самое и мой голосовой разбор готового резюме глазами рекрутера, с ответами на 1-2 твоих вопроса (отвечу в течение рабочего дня).</p>
+ <a class="button" href="index.html">👉 Конструктор резюме под должность</a>
+ </div>
+ <div class="backup" id="tgBlock" hidden>
+ <p>Если пока не готов, подпишись на мой Telegram-канал. Там я разбираю, как тебя ищут и читают изнутри найма, что на самом деле значат отказы и как делать отклики, на которые отвечают.</p>
+ <a id="tgLink" href="#">👉 Telegram-канал</a>
+ </div>
+ </section>
+ </article>
+
+ <footer>© 2026 Ольга Макарова, эксперт по карьере в IT<br>
+ Самозанятая <span class="fio">Макарова Ольга [отчество]</span>, ИНН 773370294065. Email: <a href="mailto:olgamakarova811@yandex.ru">olgamakarova811@yandex.ru</a><br>
+ <a href="konsultaciya.html">Консультация</a> · <a href="oferta.html">Оферта</a> · <a href="oferta.html#vozvrat">Условия оплаты и возврата</a> · <a href="politika.html">Политика конфиденциальности</a> · <a href="soglasie.html">Согласие на обработку персональных данных</a></footer>
+</main>
+
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<script src="nastroiki.js"></script>
+<script>
+ const root=document.documentElement,themeBtn=document.getElementById('themeBtn');
+ try{const saved=localStorage.getItem('lm-theme');if(saved){root.dataset.theme=saved}}catch(e){}
+ const icon=()=>themeBtn.textContent=root.dataset.theme==='dark'?'☀':'☾';icon();
+ themeBtn.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';icon();try{localStorage.setItem('lm-theme',root.dataset.theme)}catch(e){}});
+ const bar=document.getElementById('progress');
+ addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+ const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img');
+ document.querySelectorAll('figure.shot img').forEach(i=>i.addEventListener('click',()=>{lbImg.src=i.src;lb.classList.add('open')}));
+ lb.addEventListener('click',()=>lb.classList.remove('open'));
+ // Блок Telegram-канала появится, когда ссылка будет в nastroiki.js
+ const cfg=typeof NASTROIKI!=='undefined'?NASTROIKI:{};
+ if(/^https:\/\/\S+$/.test(String(cfg.telegramKanal||'').trim())){document.getElementById('tgLink').href=cfg.telegramKanal.trim();document.getElementById('tgBlock').hidden=false}
+ if(typeof NASTROIKI!=='undefined'&&NASTROIKI.fio)document.querySelectorAll('.fio').forEach(e=>e.textContent=NASTROIKI.fio);
+</script>
+</body>
+</html>
