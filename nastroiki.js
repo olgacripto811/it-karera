@@ -13,13 +13,16 @@ const NASTROIKI = {
   // Ссылка на Telegram-канал. Пока пусто, блок с каналом в статье скрыт.
   telegramKanal: "",
 
+  // Ссылка на сообщество ВКонтакте, начинается с https://vk.ru/ . Пока пусто, в статье не показывается.
+  vkSoobshestvo: "https://vk.ru/olgamakarovacoach",
+
   // Страница "Консультация": куда тебе пишут. Пустая строка = кнопки нет.
   telegramLichnyi: "olgamakarovacoach",    // твой личный ник без @, например olga_makarova
   maxSsylka: "",          // ссылка на твой профиль в MAX, начинается с https://max.ru/
-  vkSsylka: "",           // ссылка вида https://vk.me/твой_ник
-  cenaKonsultacii: "",
+  vkSsylka: "https://vk.me/olgamakarovacoach",           // ссылка вида https://vk.me/твой_ник
+  cenaKonsultacii: "5 900 ₽",
   cenaPosleKonstruktora: "",  // цена консультации для тех, кто купил конструктор. Пусто = без скидки
-  dlitelnost: ""          // например "60 минут". Пока пусто, не показывается
+  dlitelnost: "2 встречи по 45 минут"          // например "60 минут". Пока пусто, не показывается
 
 };
 
