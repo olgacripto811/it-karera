@@ -6,18 +6,17 @@
 <title>Консультация по карьере в IT · Ольга Макарова</title>
 <meta name="description" content="Две встречи один на один: находим, почему тебя не зовут, собираем резюме под твою должность и план до оффера.">
 <style>
-@font-face{font-family:'Montserrat';src:url('montserrat.woff') format('woff');font-weight:400 900;font-style:normal;font-display:swap}
 
-    :root{--bg:#F8F9FA;--surface:#FFFFFF;--surface2:#EEF0F4;--border:#E1E4EB;--text:#2D3748;--muted:#5F6B7E;--accent:#6B46C1;--accent-ink:#FFFFFF;--accent-soft:rgba(183,148,244,.18);--peach-soft:rgba(251,211,141,.32);--good:#2F855A;--bad:#B85C5C;--shadow:0 18px 50px rgba(45,55,72,.07)}
-    html[data-theme="dark"]{--bg:#15131C;--surface:#1E1B27;--surface2:#272334;--border:#343045;--text:#ECE9F4;--muted:#A9A2BA;--accent:#B794F4;--accent-ink:#15131C;--accent-soft:rgba(183,148,244,.15);--peach-soft:rgba(251,211,141,.12);--good:#68D391;--bad:#F09A9A;--shadow:0 18px 50px rgba(0,0,0,.3)}
+    :root{--bg:#F8F9FA;--surface:#FFFFFF;--surface2:#EEF0F4;--border:#E1E4EB;--text:#2D3748;--muted:#5F6B7E;--accent:#101216;--accent-ink:#FFFFFF;--accent-soft:rgba(120,204,206,.3);--peach-soft:rgba(251,211,141,.32);--good:#2F855A;--bad:#B85C5C;--shadow:0 18px 50px rgba(45,55,72,.07)}
+    html[data-theme="dark"]{--bg:#15131C;--surface:#1E1B27;--surface2:#272334;--border:#343045;--text:#ECE9F4;--muted:#A9A2BA;--accent:#78CCCE;--accent-ink:#15131C;--accent-soft:rgba(183,148,244,.15);--peach-soft:rgba(251,211,141,.12);--good:#68D391;--bad:#F09A9A;--shadow:0 18px 50px rgba(0,0,0,.3)}
     *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Wix Madefor Display',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
     a{color:var(--accent)}
     header{border-bottom:1px solid var(--border)}
     .head{max-width:680px;height:64px;margin:auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
     .logo{text-decoration:none;color:var(--text);font-size:15px;font-weight:900;letter-spacing:-.4px}
     .logo span{color:var(--accent)}
-    .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Montserrat',sans-serif;padding:0 14px;cursor:pointer}
+    .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Wix Madefor Display',sans-serif;padding:0 14px;cursor:pointer}
     main{max-width:680px;margin:0 auto;padding:44px 20px 60px}
     .tag{display:inline-block;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:5px 11px;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;font-weight:900}
     h1{font-size:clamp(28px,5vw,40px);line-height:1.12;letter-spacing:-1.2px;margin:16px 0 14px;font-weight:900}
@@ -34,7 +33,7 @@
     .pay{text-align:center;margin-top:26px}
     .price{font-size:44px;font-weight:900;letter-spacing:-1.2px;margin:0}
     .price small{display:block;font-size:13.5px;color:var(--muted);font-weight:600;letter-spacing:0}
-    .buy{display:flex;width:100%;align-items:center;justify-content:center;margin-top:16px;background:var(--accent);color:var(--accent-ink);font:900 17px 'Montserrat',sans-serif;padding:20px 30px;border:0;border-radius:999px;cursor:pointer;box-shadow:0 12px 30px color-mix(in srgb,var(--accent) 35%,transparent)}
+    .buy{display:flex;width:100%;align-items:center;justify-content:center;margin-top:16px;background:var(--accent);color:var(--accent-ink);font:900 17px 'Wix Madefor Display',sans-serif;padding:20px 30px;border:0;border-radius:999px;cursor:pointer;box-shadow:0 12px 30px color-mix(in srgb,var(--accent) 35%,transparent)}
     .buy[disabled]{opacity:.6;cursor:wait}
     .agree{display:grid;grid-template-columns:22px 1fr;gap:10px;text-align:left;font-size:13px;color:var(--muted);margin:18px 0 0;cursor:pointer}
     .agree input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--accent)}
@@ -63,12 +62,13 @@ fieldset{border:0;padding:0;margin:0}
 .go a:focus-visible,.opts input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .cost{font-size:30px;font-weight:900;letter-spacing:-.8px;margin:26px 0 0}.cost small{display:block;font-size:14.5px;letter-spacing:0;font-weight:500;color:var(--muted);line-height:1.5}
 </style>
+<link rel="stylesheet" href="stil.css">
 </head>
 <body>
-<header><div class="head"><a class="logo" href="statya.html">ОЛЬГА <span>МАКАРОВА</span></a><button class="btn" id="themeBtn" aria-label="Сменить тему">☾</button></div></header>
+<header><div class="head"><a class="logo" href="statya.html">Ольга <span>Макарова</span></a><button class="btn" id="themeBtn" aria-label="Сменить тему">☾</button></div></header>
 <main>
 <span class="tag">Консультация один на один</span>
-<h1>Найди свой затык и <em>собери резюме</em></h1>
+<h1>Найди свой затык и собери <span class="volna">резюме</span></h1>
 <p class="lead">Две встречи один на один. На первой находим, почему тебя не зовут. На второй собираем резюме под твою должность и план до оффера.</p>
 
 <h2>Как проходит</h2><div class="steps" style="margin-top:0"><div><b>1</b><span><strong>До встречи.</strong> Присылаешь резюме, 2-3 вакансии, на которые хочешь попасть, и цифры с hh: сколько откликов, просмотров и приглашений</span></div><div><b>2</b><span><strong>Встреча 1, 45 минут. Находим затык.</strong> Разбираем, на какую должность и уровень тебе идти, что мешает получать приглашения и что менять первым. Сразу начинаем резюме</span></div><div><b>3</b><span><strong>Между встречами. Домашнее задание.</strong> Вспоминаешь проекты и цифры: ИИ-помощник задаст вопросы и соберёт ответы. Сохрани их файлом и пришли файл или ссылку не позже чем за 3 часа до встречи. Без задания вторую встречу не проводим</span></div><div><b>4</b><span><strong>Встреча 2, 45 минут. Собираем резюме и план.</strong> Достаю опыт, который ты не считаешь важным, и вместе превращаем обязанности в результаты. Потом составляем план до оффера</span></div></div>

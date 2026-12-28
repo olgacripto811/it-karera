@@ -12,7 +12,6 @@
  <meta property="og:url" content="https://olgamakarovacoach.pro/statya.html">
  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
  <style>
-@font-face{font-family:'Montserrat';src:url('montserrat.woff') format('woff');font-weight:400 900;font-style:normal;font-display:swap}
 
  /* Палитра: светлая тема (цвета из брендбука Ольги: воздушный белый, грифельный, лаванда, мята, персик) */
  :root{
@@ -22,9 +21,9 @@
  --border:#E1E4EB;
  --text:#2D3748;
  --muted:#5F6B7E;
- --accent:#6B46C1;
+ --accent:#101216;
  --accent-ink:#FFFFFF;
- --accent-soft:rgba(183,148,244,.18);
+ --accent-soft:rgba(120,204,206,.3);
  --peach-soft:rgba(251,211,141,.32);
  --good:#2F855A;
  --bad:#B85C5C;
@@ -33,19 +32,19 @@
  /* Палитра: тёмная тема (графит с лавандой) */
  html[data-theme="dark"]{
  --bg:#15131C;--surface:#1E1B27;--surface2:#272334;--border:#343045;
- --text:#ECE9F4;--muted:#A9A2BA;--accent:#B794F4;--accent-ink:#15131C;
+ --text:#ECE9F4;--muted:#A9A2BA;--accent:#78CCCE;--accent-ink:#15131C;
  --accent-soft:rgba(183,148,244,.15);--peach-soft:rgba(251,211,141,.12);--good:#68D391;--bad:#F09A9A;
  --shadow:0 18px 50px rgba(0,0,0,.3);
  }
 
  *{box-sizing:border-box}
  html{scroll-behavior:smooth;scroll-padding-top:84px}
- body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+ body{margin:0;background:var(--bg);color:var(--text);font-family:'Wix Madefor Display',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
  a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
  strong{font-weight:800}
  em{font-style:italic;font-weight:500}
  img{max-width:100%;display:block}
- .progress{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#B794F4,#FBD38D);z-index:100}
+ .progress{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#78CCCE,#FDBF68);z-index:100}
 
  header.site{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px)}
  .head{max-width:960px;min-height:64px;margin:auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -54,7 +53,7 @@
  .logo b span{color:var(--accent)}
  .logo small{display:block;font-size:11.5px;color:var(--muted);font-weight:600}
  .actions{display:flex;gap:8px;flex-shrink:0}
- .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Montserrat',sans-serif;padding:0 14px;cursor:pointer}
+ .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Wix Madefor Display',sans-serif;padding:0 14px;cursor:pointer}
  .btn:hover{border-color:var(--accent)}
 
  main{max-width:960px;margin:0 auto;padding:0 24px 80px}
@@ -65,7 +64,7 @@
  h1{font-size:clamp(32px,5.6vw,56px);letter-spacing:-2px;line-height:1.08;margin:18px 0 18px;font-weight:900}
  .lead{font-size:clamp(17px,2.2vw,20px);line-height:1.55;color:var(--muted);font-style:italic;font-weight:500;margin:0}
  .author-chip{display:flex;align-items:center;gap:12px;margin-top:26px}
- .author-chip .ava{width:48px;height:48px;border-radius:50%;overflow:hidden;border:2px solid #B794F4}
+ .author-chip .ava{width:48px;height:48px;border-radius:50%;overflow:hidden;border:2px solid #78CCCE}
  .author-chip .ava img{width:100%;height:100%;object-fit:cover}
  .author-chip b{display:block;font-size:14px}.author-chip span{font-size:12.5px;color:var(--muted)}
 
@@ -95,7 +94,7 @@
  .callout{margin:24px 0;padding:20px 22px;border-radius:16px;background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent)}
  .callout .cap{font-size:10.5px;font-weight:900;color:var(--accent);letter-spacing:1.1px;text-transform:uppercase;margin-bottom:6px}
  .callout p:last-child{margin-bottom:0}
- .callout.peach{background:var(--peach-soft);border-left-color:#E0A84A}
+ .callout.peach{background:var(--peach-soft);border-left-color:#FDBF68}
  .callout.method{border-left-color:var(--good)}.callout.method .cap{color:var(--good)}
  .callout h3{margin-top:0}
 
@@ -133,7 +132,7 @@
  .story dd p{margin:0 0 10px}.story dd p:last-child{margin:0}
 
  .author{display:grid;grid-template-columns:140px 1fr;gap:22px;align-items:start;padding:22px;border-radius:20px;border:1px solid var(--border);background:var(--surface);margin:20px 0 0}
- .author .photo{width:140px;height:140px;border-radius:18px;overflow:hidden;border:3px solid #B794F4}
+ .author .photo{width:140px;height:140px;border-radius:18px;overflow:hidden;border:3px solid #78CCCE}
  .author .photo img{width:100%;height:100%;object-fit:cover}
  .author ul{margin:8px 0 14px}
  .author p:last-child{margin-bottom:0}
@@ -153,9 +152,9 @@
  .subscribe h3{margin:0 0 6px;font-size:18px}
  .subscribe p{margin:0 0 14px;font-size:15px;color:var(--muted)}
  .subscribe .row{display:flex;gap:10px;flex-wrap:wrap}
- .subscribe input[type=email]{flex:1 1 240px;height:48px;border:1px solid var(--border);border-radius:999px;background:var(--bg);color:var(--text);font:600 15px 'Montserrat',sans-serif;padding:0 18px}
+ .subscribe input[type=email]{flex:1 1 240px;height:48px;border:1px solid var(--border);border-radius:999px;background:var(--bg);color:var(--text);font:600 15px 'Wix Madefor Display',sans-serif;padding:0 18px}
  .subscribe input[type=email]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
- .subscribe button{height:48px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:900 14px 'Montserrat',sans-serif;padding:0 22px;cursor:pointer}
+ .subscribe button{height:48px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:900 14px 'Wix Madefor Display',sans-serif;padding:0 22px;cursor:pointer}
  .subscribe button:hover{filter:brightness(1.08)}
  .subscribe .consent{display:flex;gap:10px;align-items:flex-start;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
  .subscribe .consent input{margin-top:3px;flex-shrink:0;accent-color:var(--accent)}
@@ -180,13 +179,14 @@
  .subscribe button{width:100%}
  }
  </style>
+<link rel="stylesheet" href="stil.css">
 </head>
 <body>
 <div class="progress" id="progress"></div>
 
 <header class="site">
  <div class="head">
- <a class="logo" href="#top"><b>ОЛЬГА <span>МАКАРОВА</span></b><small>Больше 20 лет по ту сторону найма. Теперь на стороне айтишника</small></a>
+ <a class="logo" href="#top"><b>Ольга <span>Макарова</span></b><small>Больше 20 лет по ту сторону найма. Теперь на стороне айтишника</small></a>
  <div class="actions">
  <button class="btn top-text" onclick="document.querySelector('.toc').scrollIntoView()">Содержание</button>
  <button class="btn" id="themeBtn" aria-label="Сменить тему">☾</button>
@@ -197,7 +197,7 @@
 <main id="top">
  <section class="hero">
  <span class="eyebrow">Бесплатная статья · карьера в IT</span>
- <h1>Как сделать резюме в IT, которое найдут и откроют на hh, даже если сейчас в ответ тишина</h1>
+ <h1>Как сделать резюме в IT, которое <span class="volna">найдут</span> и откроют на hh, даже если сейчас в ответ тишина</h1>
  <p class="lead">Больше 20 лет я сама подбирала айтишников. Показываю, с чего начинать резюме и какие 5 вещей в нём должны совпасть с вакансией. В конце проверка, которую можно сделать прямо сейчас.</p>
  <div class="author-chip"><div class="ava"><img src="author.jpg" alt="Ольга Макарова"></div><div><b>Ольга Макарова</b><span>эксперт по карьере в IT</span></div></div>
  </section>

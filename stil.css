@@ -1,0 +1,26 @@
+/* Стиль из брендбука «Мягкая волна», декабрь 2026 */
+@font-face{font-family:'Wix Madefor Display';src:url(wix-cyrillic-400.woff2) format('woff2');font-weight:100 450;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Wix Madefor Display';src:url(wix-latin-ext-400.woff2) format('woff2');font-weight:100 450;font-display:swap;unicode-range:U+0100-02BA,U+20A0-20C0}
+@font-face{font-family:'Wix Madefor Display';src:url(wix-latin-400.woff2) format('woff2');font-weight:100 450;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2122,U+2212}
+@font-face{font-family:'Wix Madefor Display';src:url(wix-cyrillic-500.woff2) format('woff2');font-weight:451 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Wix Madefor Display';src:url(wix-latin-ext-500.woff2) format('woff2');font-weight:451 900;font-display:swap;unicode-range:U+0100-02BA,U+20A0-20C0}
+@font-face{font-family:'Wix Madefor Display';src:url(wix-latin-500.woff2) format('woff2');font-weight:451 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2122,U+2212}
+:root{--bg:#F1F3F4;--surface:#FFFFFF;--surface2:#E6E9EB;--border:#DDE1E4;--text:#101216;--muted:#5B626B;--accent:#101216;--accent-ink:#FFFFFF;--accent-soft:rgba(120,204,206,.3);--peach-soft:rgba(253,191,104,.34);--good:#1F7A7C;--bad:#B5432B;--shadow:none}
+html[data-theme="dark"]{--bg:#101216;--surface:#1A1D22;--surface2:#262A30;--border:#32373E;--text:#F1F3F4;--muted:#A5ACB4;--accent:#78CCCE;--accent-ink:#101216;--accent-soft:rgba(120,204,206,.16);--peach-soft:rgba(253,191,104,.14);--good:#78CCCE;--bad:#F48067;--shadow:none}
+body{font-weight:400;font-size:17px;line-height:1.55}
+em{font-style:normal;font-weight:inherit}
+h1{font-weight:500;letter-spacing:-.037em;line-height:1.14}
+h2,h3{font-weight:500;letter-spacing:-.025em}
+.lead{font-style:normal;font-weight:400}
+.logo,.logo b{font-weight:500;letter-spacing:-.02em;font-size:17px}.logo span,.logo b span{color:inherit}.logo small{font-weight:400}
+.card li,.card p,.steps div,.opts label,.msg,.who,.price small,.cta .price{font-weight:400}
+.eyebrow,.tag,.kicker,.card .label,.story dt{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+.eyebrow,.tag{color:var(--text)}
+.volna{color:#101216;background:url(volna.png) center/100% 100% no-repeat;padding:.06em .16em .16em .13em;margin:0 0 0 -.05em;white-space:nowrap}
+.progress{background:linear-gradient(90deg,#78CCCE,#D2F1BB,#FDBF68,#F48067)}
+.buy{box-shadow:none}
+.author-chip .ava,.author .photo{border:0}
+.cta{background:url(gradient.jpg) center/cover;color:#101216}
+.cta h2,.cta a:not(.button){color:#101216}
+.cta .price,html[data-theme="dark"] .cta .price{background:rgba(255,255,255,.42)}
+.cta .button{background:#101216;color:#fff}
