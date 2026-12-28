@@ -15,8 +15,11 @@ h2,h3{font-weight:500;letter-spacing:-.025em}
 .logo,.logo b{font-weight:500;letter-spacing:-.02em;font-size:17px}.logo span,.logo b span{color:inherit}.logo small{font-weight:400}
 .card li,.card p,.steps div,.opts label,.msg,.who,.price small,.cta .price{font-weight:400}
 .eyebrow,.tag,.kicker,.card .label,.story dt{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
-.eyebrow,.tag{color:var(--text)}
-.volna{color:#101216;background:url(volna.png) center/100% 100% no-repeat;padding:.06em .16em .16em .13em;margin:0 0 0 -.05em;white-space:nowrap}
+.eyebrow,.tag{color:#101216;background:#98D6DA}
+h1{isolation:isolate}
+.volna{position:relative;color:#101216;white-space:nowrap;padding:0 .2em;margin:0 -.04em}
+.volna::before{content:'';position:absolute;z-index:-1;left:0;right:0;top:-.1em;bottom:-.16em;background:url(volna-2.png) center/100% 100% no-repeat}
+html[data-theme="dark"] .volna{color:#101216}
 .progress{background:linear-gradient(90deg,#78CCCE,#D2F1BB,#FDBF68,#F48067)}
 .buy{box-shadow:none}
 .author-chip .ava,.author .photo{border:0}
@@ -24,9 +27,26 @@ h2,h3{font-weight:500;letter-spacing:-.025em}
 .cta h2,.cta a:not(.button){color:#101216}
 .cta .price,html[data-theme="dark"] .cta .price{background:rgba(255,255,255,.42)}
 .cta .button{background:#101216;color:#fff}
-/* Пастельная линейка: бирюзовый #DDF2F3, салатовый #EBF9E0, абрикосовый #FEEDD5, коралловый #FCDFD9 */
-.card.accent{background:url(plashka.jpg) center/100% 100%;color:#101216;border:0}
+/* Три вида плашек.
+   1. Белая: списки, шаги, содержание.
+   2. Пастельная бирюзовая #DDF2F3 с 3D-иконкой: важные мысли.
+   3. Градиент: одна в начале статьи и призыв в конце.
+   Скругление 20px, без рамок, поля одинаковые. */
+.card,.callout,.toc,.link,.step,.steps>div:not(.step),.story,.author,.backup,.who,.get,.fit div,.places div,.how div,.story div,.o-bonus,.faq details,figure.shot,blockquote,.subscribe{border-radius:20px;border:0;box-shadow:none}
+.card,.callout,.toc,.author,.backup,.story,blockquote{padding:24px}
+.card,.toc,.link,.step,.author,.backup{background:var(--surface)}
+.link .n,.step .n,.steps b,.places b,.how b{background:var(--accent-soft);color:var(--text);font-weight:500;border-radius:11px}
+.step .step-body b,.link b.t{background:none}
+.link.final,.card.peach,.callout,.callout.peach,blockquote{background:var(--accent-soft);color:var(--text)}
+.callout{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:center}
+blockquote{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:center;font-size:clamp(18px,2.4vw,21px);font-weight:500;letter-spacing:-.01em}
+.callout h3{margin:0 0 8px}.callout p:last-child{margin-bottom:0}
+.callout:not(:has(.ikonka)),blockquote:not(:has(.ikonka)){display:block}
+.ikonka{width:72px;height:72px;object-fit:contain;display:block}
+.card.peach .ikonka,.cta .ikonka{margin:0 0 12px -4px}
+.card.accent{background:url(plashka.jpg) center/100% 100%;color:#101216}
 .card.accent .label{opacity:1}
-blockquote{background:url(plashka-2.jpg) center/100% 100%;color:#101216;font-weight:500}
-html[data-theme="light"] .card.peach{background:#DDF2F3;border-color:transparent}
-html[data-theme="light"] .callout.peach{background:#FCDFD9;border-left-color:#F48067}
+.cta{border-radius:20px;padding:28px 24px}
+.ic,.get .ic,.get.personal .ic,.o-bonus-ic{background:none}
+.ic .ikonka,.o-bonus-ic .ikonka{width:52px;height:52px}
+@media(max-width:720px){.card,.callout,.toc,.author,.backup,.story,blockquote{padding:20px}.callout,blockquote{grid-template-columns:56px 1fr;gap:14px;align-items:start}.callout .ikonka,blockquote .ikonka{width:56px;height:56px}}
